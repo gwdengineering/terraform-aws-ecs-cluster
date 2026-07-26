@@ -17,7 +17,7 @@ variable "container_insights" {
   nullable = false
 }
 
-// -- Misc -----------------------
+# -- Misc -----------------------
 
 variable "tags" {
   description = "Tags to apply to the ECS resources"
