@@ -6,5 +6,10 @@ resource "aws_ecs_cluster" "this" {
     value = var.container_insights
   }
 
-  tags = var.tags
+  tags = merge(
+    {
+      Name = var.name
+    },
+    var.tags
+  )
 }

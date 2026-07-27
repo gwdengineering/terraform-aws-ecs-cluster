@@ -80,7 +80,8 @@ This module reads no data sources.
   `enabled` for the standard tier or `disabled` to turn it off.
 - `name` forces replacement. Changing it destroys the cluster and creates a new
   one, which fails while any service still refers to the old cluster.
-- Tags are passed through exactly as given. The module adds none of its own.
+- The module sets `Name` to the cluster name. Everything else in `tags` is
+  passed through as given, and a caller setting `Name` overrides it.
 
 ## Limitations
 
