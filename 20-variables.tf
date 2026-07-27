@@ -10,11 +10,12 @@ variable "container_insights" {
   type    = string
   default = "enhanced"
 
+  nullable = false
+
   validation {
     condition     = contains(["disabled", "enabled", "enhanced"], var.container_insights)
-    error_message = "container_insights must be one of 'disabled', 'enabled', or 'enhanced'"
+    error_message = "container_insights must be one of disabled, enabled, or enhanced."
   }
-  nullable = false
 }
 
 # -- Misc -----------------------
