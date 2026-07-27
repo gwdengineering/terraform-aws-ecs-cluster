@@ -7,7 +7,7 @@ services, and task definitions are left to the caller.
 
 ```hcl
 module "platform_cluster" {
-  source = "git::https://gitlab.com/dalziel-engineering/automation/iac/modules/aws-ecs-cluster.git?ref=v0.1.0"
+  source = "git::https://gitlab.com/dalziel-engineering/automation/iac/modules/aws-ecs-cluster.git?ref=v0.2.0"
 
   name = "platform"
 
@@ -21,7 +21,7 @@ With Container Insights on the cheaper tier:
 
 ```hcl
 module "sandbox_cluster" {
-  source = "git::https://gitlab.com/dalziel-engineering/automation/iac/modules/aws-ecs-cluster.git?ref=v0.1.0"
+  source = "git::https://gitlab.com/dalziel-engineering/automation/iac/modules/aws-ecs-cluster.git?ref=v0.2.0"
 
   name               = "sandbox"
   container_insights = "enabled"
